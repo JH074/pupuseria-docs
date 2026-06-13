@@ -1,7 +1,7 @@
 # Sistema de Gestión de Pupusería Docs
 Bienvenido a la documentación del Sistema de Gestión de Pupusería.
 
-<img src="..\img\logo_pupuseria.png" width="100">
+<img src="img/logo_pupuseria.png" width="200">
 
 Este sistema permite administrar productos, sucursales y horarios.
 
