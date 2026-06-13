@@ -1,0 +1,46 @@
+site_name: Pupuseria Docs
+
+theme:
+  name: material
+  language: es
+  favicon: img/logo_pupuseria.png
+  logo: img/logo_pupuseria.png
+  palette:
+    # Modo Claro
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: red
+      accent: red
+      toggle:
+        icon: material/brightness-7
+        name: Modo oscuro
+    # Modo Oscuro 
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: red
+      accent: red
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+  font:
+    text: Poppins      
+    code: Fira Code    
+  features:
+    - navigation.tabs
+  
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed
+
+plugins:
+  - search
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Sucursales: sucursales.md
+  - Horarios: horarios.md
+  - Productos: productos.md
